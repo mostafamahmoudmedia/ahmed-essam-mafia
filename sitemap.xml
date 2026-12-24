@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ahmedessammafia.pages.dev/</loc>
+    <image:image>
+      <image:loc>https://ahmedessammafia.pages.dev/ahmed-essam-mafia.jpg</image:loc>
+      <image:title>أحمد عصام (مافيا)</image:title>
+      <image:caption>أحمد عصام (مافيا)، مواليد 29 سبتمبر 2003</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedessammafia.pages.dev/articles/ahmed-essam-mafia.html</loc>
+    <image:image>
+      <image:loc>https://ahmedessammafia.pages.dev/ahmed-essam-mafia.jpg</image:loc>
+      <image:title>أحمد عصام (مافيا)</image:title>
+    </image:image>
+  </url>
+</urlset>
